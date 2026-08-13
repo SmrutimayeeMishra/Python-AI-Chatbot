@@ -12,7 +12,7 @@ Features
 📝 Conversation history during the active session
 🔐 Secure API key management
 ⚡ Simple and user-friendly interface
-Technologies Used
+Technologies Use
 Python
 Streamlit
 OpenAI API
