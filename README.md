@@ -19,7 +19,7 @@ OpenAI API
 python-dotenv
 How It Works
 
-The user enters a question in the chat input. The application sends the message to the OpenAI API, receives the generated response, and displays it in the chatbot interface. Previous messages are maintained during the session to provide a continuous conversation experience.
+The user enters a question in the chat input. The application sends the message to the OpenAI API, receives the generated response, and displays it in the chatbot interface. Previous messages are maintained during the session to provide a continuous conversation experience
 
 Future Enhancements
 
