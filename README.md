@@ -1,24 +1,70 @@
-🤖 AI Chatbot Using Python
+# 🤖 AI Chatbot Using Python
 
-This project is a ChatGPT-style AI chatbot developed using Python and Streamlit. It provides an interactive web-based interface that allows users to communicate with an AI assistant by entering questions or messages and receiving AI-generated responses.
+This project is a ChatGPT-style conversational AI chatbot developed using **Python and Streamlit**. It provides an interactive web-based interface where users can enter questions and receive AI-generated responses.
 
-The chatbot uses the OpenAI API to generate intelligent and conversational answers. Streamlit is used to create the user interface, while Python manages the application logic and communication with the AI model. The project uses python-dotenv to securely store and access the API key through environment variables.
+## 🚀 Features
 
-Features
-💬 ChatGPT-style interactive chat interface
+* 💬 ChatGPT-style chat interface
+* 🤖 AI-powered responses using OpenAI API
+* 🐍 Developed with Python
+* 🌐 Interactive web interface using Streamlit
+* 💾 Maintains conversation history during the session
+* 🔐 API key stored securely using environment variables
+* ⚡ Simple and user-friendly interface
 
-🤖 AI-generated responses using OpenAI API
+## 🛠️ Technologies Used
 
-🐍 Developed using Python
+* Python
+* Streamlit
+* OpenAI API
+* python-dotenv
 
-🌐 Web application built with Streamlit
+## 📂 Project Structure
 
-📝 Conversation history during the active session
+```text
+AI-Chatbot/
+│
+├── app.py
+├── .env
+├── requirements.txt
+└── README.md
+```
 
-🔐 Secure API key management
+## ▶️ How to Run
 
-⚡ Simple and user-friendly interface
+1. Clone the repository.
+2. Create and activate a Python virtual environment.
+3. Install the required packages.
+4. Add your OpenAI API key to the `.env` file.
+5. Run the Streamlit application.
 
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser.
+
+## 🔐 Security
+
+The OpenAI API key should **never be uploaded to GitHub**. Store it in a `.env` file and add `.env` to `.gitignore`.
+
+## 🎯 Future Improvements
+
+* User login and registration
+* MySQL database integration
+* Permanent chat history
+* New Chat functionality
+* PDF/document upload
+* Question answering from uploaded documents
+* Voice input and output
+* Dark mode
+* Improved ChatGPT-style UI
+
+## 👩‍💻 Author
+
+**Smrutimayee Mishra**
+
+This project was developed as a Python/AI learning project to understand conversational AI, API integration, and web application development using Streamlit.
 Technologies Use
 Python
 
