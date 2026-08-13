@@ -1,4 +1,4 @@
-🤖 AI Chatbot Using Python and Streamlit
+🤖 AI Chatbot Using Python
 
 This project is a ChatGPT-style AI chatbot developed using Python and Streamlit. It provides an interactive web-based interface that allows users to communicate with an AI assistant by entering questions or messages and receiving AI-generated responses.
 
