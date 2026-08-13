@@ -62,25 +62,5 @@ The OpenAI API key should **never be uploaded to GitHub**. Store it in a `.env` 
 
 ## 👩‍💻 Author
 
-**Smrutimayee Mishra**
+Smrutimayee Mishra
 
-This project was developed as a Python/AI learning project to understand conversational AI, API integration, and web application development using Streamlit.
-Technologies Use
-Python
-
-Streamlit
-
-OpenAI API
-
-python-dotenv
-
-How It Works
-
-
-The user enters a question in the chat input. The application sends the message to the OpenAI API, receives the generated response, and displays it in the chatbot interface. Previous messages are maintained during the session to provide a continuous conversation experience
-
-Future Enhancements
-
-Future versions can include user login and registration, MySQL database integration, permanent chat history, PDF and document upload, voice input, text-to-speech, dark mode, multiple chat sessions, and document-based question answering.
-
-This project is designed as a practical learning project for understanding Artificial Intelligence, Python programming, API integration, conversational AI, and web application development
