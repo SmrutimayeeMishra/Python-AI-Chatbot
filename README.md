@@ -25,4 +25,4 @@ Future Enhancements
 
 Future versions can include user login and registration, MySQL database integration, permanent chat history, PDF and document upload, voice input, text-to-speech, dark mode, multiple chat sessions, and document-based question answering.
 
-This project is designed as a practical learning project for understanding Artificial Intelligence, Python programming, API integration, conversational AI, and web application development.
+This project is designed as a practical learning project for understanding Artificial Intelligence, Python programming, API integration, conversational AI, and web application development
